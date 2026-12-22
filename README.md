@@ -17,7 +17,7 @@ web platforms, desktop systems, databases and WhatsApp automation.
 - **RealStateRentSystem** – C# WinForms system for property and rental management, multi-user, with hardware integration.
 - **WhatsApp AI agent** – Desktop app (C#) that auto-replies to WhatsApp messages using a local AI model.
 
-Most of my client and company code is private. The public repositories here are code samples and assessment tasks.
+Most of my client and company code is private. Happy to walk through my work or share code samples on request.
 
 ### Languages
 Arabic (native) · English (C1) · Dutch (B1)
